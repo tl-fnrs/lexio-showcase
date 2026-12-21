@@ -12,3 +12,7 @@ Este repositório é a montra do [Lexio](https://lexio.pt). Contém a documenta�
 1. Cria um branch a partir de `main`.
 2. Faz a alteração e confirma que os ficheiros em `docs/readme/` continuam a abrir bem nos temas claro e escuro.
 3. Abre um pull request com uma descrição curta do que mudou.
+
+## Mensagens de commit
+
+Usa mensagens curtas, no imperativo e com um prefixo, por exemplo `docs: corrige ligação do README`. Se o trabalho foi feito a pares, acrescenta uma linha `Co-authored-by:` no fim da mensagem para dar o crédito.
